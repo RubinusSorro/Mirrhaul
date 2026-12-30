@@ -56,7 +56,7 @@ It is also my computer vision practice project. It is mobile-first, designed aro
 - [x] On-device storage of items and the To-Buy list
 - [x] Content security policy for production builds
 - [x] Automated unit and integration tests
-- [x] Long-sleeve try-on: implemented, with a fix still to be confirmed on a real device
+- [x] Long-sleeve try-on
 - [x] Automatic alignment points
 
 ### Ongoing
