@@ -1,0 +1,29 @@
+.top{display:grid;grid-template-columns:64px 1fr 64px;align-items:center;text-align:center;padding:0 8px;border-bottom:1px solid var(--line)}
+.top h1{font-size:17px}
+.drop{display:grid;place-content:center;justify-items:center;gap:8px;min-height:360px;margin-top:8px;padding:24px;text-align:center;border:1px dashed var(--muted);border-radius:var(--radius);background:var(--surface);color:var(--muted);position:relative}
+.drop strong{color:var(--ink);font-size:18px}
+.drop input{position:absolute;inset:0;width:100%;opacity:0}
+.drop:focus-within{outline:2px solid var(--accent)}
+.stage{position:relative;width:fit-content;margin:12px auto;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;background:var(--surface)}
+.stage img{display:block;max-width:100%;max-height:46dvh;min-width:200px;pointer-events:none}
+.checker{background:repeating-conic-gradient(#e4e6e9 0 25%,#fff 0 50%) 0 0/20px 20px}
+.point{position:absolute;width:18px;height:18px;margin:-9px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--ink);pointer-events:none}
+.guide{display:flex;align-items:center;gap:12px;padding-top:8px}
+.guide svg{width:72px;height:72px}
+.guide path{fill:var(--surface);stroke:var(--muted);stroke-width:2}
+.guide circle{fill:var(--accent);stroke:#fff;stroke-width:2}
+.guide small{display:block;color:var(--muted)}
+.row{display:flex;justify-content:center;gap:32px;margin-bottom:4px}
+.wide{display:block;width:100%;margin-top:8px}
+.note{font-size:13px;color:var(--muted);text-align:center}
+.error{margin:8px 0;padding:12px;border-left:3px solid var(--danger);background:var(--surface);color:var(--danger)}
+.options{border:0;display:flex;gap:8px;margin-top:20px}
+.options legend{margin-bottom:8px;font-weight:600}
+.options button{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.options [aria-pressed=true]{border:2px solid var(--accent);font-weight:600}
+.name{display:block;margin:20px 0;font-weight:600}
+.name input{display:block;width:100%;min-height:48px;margin-top:8px;padding:0 12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);font-weight:400}
+.spinner{width:28px;height:28px;border:3px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* keep the main action reachable above Brave's toolbar */
+button.wide[class*=primary]{position:sticky;bottom:8px;z-index:2}

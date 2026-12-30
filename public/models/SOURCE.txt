@@ -1,0 +1,3 @@
+MoveNet SinglePose Lightning (Google, Apache 2.0): tfhub.dev/google/movenet/singlepose/lightning/4
+Converted copy from the npm package @vladmandic/human-models 3.0.4 (MIT).
+U2NetP (Apache 2.0, github.com/xuebinqin/U-2-Net), ONNX file from the danielgatis/rembg v0.0.0 release.
